@@ -39,11 +39,6 @@ El tablero permite explorar la condición de rotación y el ingreso mensual medi
    ```
 8. Abrir la dirección local que indique Streamlit (normalmente http://localhost:8501).
 
-## Publicación
-**Dashboard Streamlit:** PENDIENTE DE PUBLICAR  
-**Repositorio GitHub:** PENDIENTE DE CREAR
-
-Para publicar, crear un repositorio público en GitHub con estos archivos. Luego ingresar a Streamlit Community Cloud, conectar la cuenta de GitHub, seleccionar el repositorio y establecer `app.py` como archivo principal.
 
 ## Datos académicos
 - Estudiante: Laureano Esteban Castrellon Perez
